@@ -1,0 +1,74 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'birthday/style.css' %}">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday</title>
+<head>
+    <!-- 1. Google Font First -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+    
+    <!-- 2. Your CSS Second -->
+    <link rel="stylesheet" href="{% static 'birthday/style.css' %}">
+<link rel="stylesheet" href="{% static 'birthday/css/style.css' %}">
+</head>
+<body>
+
+  <!-- ============ SCREEN 1: RED BIRTHDAY PARTY ============ -->
+  <section id="party-screen">
+    <div class="glow-bg"></div>
+
+    <h1 class="party-title">Happy Birthday, <span id="his-name">Keetchu Baby</span> 🎉</h1>
+    <p class="party-subtitle">pop every balloon first, then blow out the candles...</p>
+
+    <div id="balloon-field">
+      <!-- Each balloon has a data-note; edit the words if you like -->
+      <div class="balloon" data-note="I still smile at my phone like an idiot when you text me">🎈</div>
+      <div class="balloon" data-note="You are my favorite person, even from this far away">🎈</div>
+      <div class="balloon" data-note="Every mile between us just makes me want you closer">🎈</div>
+      <div class="balloon" data-note="Thank you for being patient with every time-zone headache">🎈</div>
+      <div class="balloon" data-note="I love how you always know what to say when I'm having a bad day">🎈</div>
+      <div class="balloon" data-note="You make ordinary days feel like something worth remembering">🎈</div>
+    </div>
+
+    <div id="cake-wrap">
+      <div id="cake">
+        <div class="candle"><span class="flame"></span></div>
+        <div class="candle"><span class="flame"></span></div>
+        <div class="candle"><span class="flame"></span></div>
+        <div class="cake-top"></div>
+        <div class="cake-middle"></div>
+        <div class="cake-bottom"></div>
+      </div>
+      <button id="wish-btn">Make a wish 🕯️</button>
+      <p id="hint-text">pop all the balloons to light this up</p>
+    </div>
+  </section>
+
+  <!-- ============ SCREEN 2: THE UNIVERSE ============ -->
+  <section id="universe-screen" class="hidden">
+    <canvas id="stars-canvas"></canvas>
+
+    <h2 class="universe-title">click a star, my Love</h2>
+
+    <!-- 8 special clickable stars — edit the data-message text with your real memories -->
+    <div class="special-star" style="top:18%; left:12%;" data-message="Remember the first night we talked until neither of us could keep our eyes open?"></div>
+    <div class="special-star" style="top:30%; left:75%;" data-message="I love how horny you make me every single time."></div>
+    <div class="special-star" style="top:55%; left:20%;" data-message="A casual reminder that I would always bring up silly fights because I believe you talk with other females."></div>
+    <div class="special-star" style="top:65%; left:60%;" data-message="Our inside jokes could fill a whole book by now. I wouldn't trade a single one."></div>
+    <div class="special-star" style="top:20%; left:45%;" data-message="Thank you for handling a chaotic and moody person like me."></div>
+    <div class="special-star" style="top:75%; left:80%;" data-message="I'm so proud of you. Whatever this year brings, I'm cheering for you from wherever I am."></div>
+    <div class="special-star" style="top:45%; left:88%;" data-message="Some nights I miss you a little more and I Wish I could hold you tightly in my arms."></div>
+    <div class="special-star special-star--final" style="top:40%; left:33%;" data-message="Happy birthday, my love. Distance is just a number — my heart's already there with you. Forever yours."></div>
+
+    <div id="message-box" class="hidden">
+      <p id="message-text"></p>
+      <button id="close-message">close</button>
+    </div>
+  </section>
+
+  <script src="{% static 'birthday/script.js' %}"></script>
+</body>
+</html>
